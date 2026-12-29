@@ -26,80 +26,45 @@
   margin: 0;
 }
 
-/*
- * Same look as the sub-page links on the ATI dashboard: no border, soft tint,
- * everything centred under a round icon. Square, and not clickable.
- */
+/* White card with a coloured strip along the top that fades out. Square, not clickable. */
 .hero-card {
+  position: relative;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
+  justify-content: flex-end;
+  gap: 6px;
   aspect-ratio: 1;
-  padding: 14px 12px;
+  overflow: hidden;
+  padding: 20px 18px 18px;
+  border: 1px solid var(--line-strong);
   border-radius: 16px;
-  background: var(--tint);
-  text-align: center;
+  background: #fff;
+  box-shadow: 0 2px 8px #1018280a;
 }
 
-.hero-card__icon {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 4px;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  color: var(--accent-deep);
+.hero-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(to right, var(--card-color), transparent);
 }
 
-.hero-card__icon svg {
-  width: 24px;
-  height: 24px;
-}
-
-/* The figure, with the short gradient bar in front of it. */
 .hero-card__value {
-  position: relative;
   margin: 0;
-  padding-left: 12px;
   color: var(--navy);
-  font-size: clamp(24px, 2.4vw, 30px);
+  font-size: clamp(28px, 2.6vw, 36px);
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1;
   font-variant-numeric: tabular-nums;
 }
 
-.hero-card__value::before {
-  content: '';
-  position: absolute;
-  top: 0.12em;
-  bottom: 0.12em;
-  left: 0;
-  width: 4px;
-  border-radius: 4px;
-  background: linear-gradient(135deg, #0c9fc1 0%, #5bb2c6 100%);
-}
-
-/* The lead figure gets the filled icon and the accent number. */
-.hero-card--lead .hero-card__icon {
-  background: linear-gradient(135deg, #0c9fc1 0%, #5bb2c6 100%);
-  color: #fff;
-  box-shadow: 0 4px 12px #0c9fc124;
-}
-
-.hero-card--lead .hero-card__value {
-  color: var(--accent);
-}
-
-/* Comes first in the markup, so screen readers say what the number counts; shown below it. */
+/* First in the markup, so screen readers say what the number counts; shown below it. */
 .hero-card__label {
   order: 1;
-  max-width: 16ch;
   color: var(--muted);
   font-size: 14px;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 /* Title above the cards. */
@@ -114,7 +79,7 @@
   }
 }
 
-/* Two per row on phones; the cards grow taller than square if a label needs it. */
+/* Two per row on phones; a card grows taller than square if its label needs it. */
 @media (max-width: 520px) {
   .hero__cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -123,6 +88,6 @@
 
   .hero-card {
     aspect-ratio: auto;
-    min-height: 150px;
+    min-height: 140px;
   }
 }

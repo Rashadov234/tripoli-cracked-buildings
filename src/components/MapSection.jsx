@@ -10,17 +10,16 @@ import './MapSection.css';
  */
 export default function MapSection({
   ref,
-  hidden,
   neighbourhood,
   topic,
   onToggleTopic,
   onOpenBuilding,
 }) {
-  // 'map' or 'stacks' ("Side by side").
+  // 'map' or 'stacks' ("By Neighbourhood").
   const [view, setView] = useState('map');
 
   return (
-    <section className="container map-section" ref={ref} hidden={hidden}>
+    <section className="container map-section" ref={ref}>
       <MapHeading
         neighbourhood={neighbourhood}
         topic={topic}

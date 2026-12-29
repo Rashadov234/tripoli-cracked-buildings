@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import Breadcrumb from './components/Breadcrumb.jsx';
 import BuildingDialog from './components/BuildingDialog.jsx';
 import { BuildingIconSprite } from './components/BuildingIcon.jsx';
 import Hero from './components/Hero.jsx';
@@ -12,15 +11,14 @@ import { MAP_HASH, readRoute } from './lib/route.js';
 
 /*
  * App owns the state shared between sections:
- *   route    - which page is shown, read from the address (see lib/route.js)
+ *   route    - where the reader is on the page, read from the address (see lib/route.js)
  *   topicId  - the topic lit up on the map, or null
  *   openFile - the building file open in the dialog, or null:
  *              { building, buildings, entrance }
  *              `buildings` is the list the arrows step through,
  *              `entrance` says how the drawing animates in.
  *
- * Both pages stay mounted and are only hidden, so the register keeps its
- * filters and the map keeps its view when the reader moves between them.
+ * The register sits at the end of the page, below the map.
  */
 export default function App() {
   const [route, setRoute] = useState(readRoute);
@@ -30,16 +28,16 @@ export default function App() {
   const mapSectionRef = useRef(null);
   const previousPageRef = useRef(null);
 
-  const isRegister = route.page === 'register';
   const neighbourhood = neighbourhoodsById[route.neighbourhoodId] ?? null;
   const topic = topicsById[topicId] ?? null;
 
-  const scrollToMap = () => {
-    mapSectionRef.current.scrollIntoView({
+  const scrollIntoView = (element) => {
+    element.scrollIntoView({
       block: 'start',
       behavior: prefersReducedMotion() ? 'auto' : 'smooth',
     });
   };
+  const scrollToMap = () => scrollIntoView(mapSectionRef.current);
 
   useEffect(() => {
     const handleHashChange = () => {
@@ -60,17 +58,15 @@ export default function App() {
 
   // Put the reader in the right place after each navigation.
   useEffect(() => {
-    const previousPage = previousPageRef.current;
+    const isFirstLoad = previousPageRef.current === null;
     previousPageRef.current = route.page;
 
-    const isFirstLoad = previousPage === null;
-    if (isFirstLoad && !route.neighbourhoodId) return;
-
-    const isBackFromRegister = previousPage === 'register' && !route.neighbourhoodId;
-    if (route.page === 'register' || isBackFromRegister) {
-      window.scrollTo({ top: 0, behavior: 'instant' });
+    if (route.page === 'register') {
+      // On first load the browser has already jumped to the register by its id.
+      if (!isFirstLoad) scrollIntoView(document.getElementById('register'));
       return;
     }
+    if (isFirstLoad && !route.neighbourhoodId) return;
 
     const isMapAboveScreen = mapSectionRef.current.getBoundingClientRect().top < 0;
     if (route.neighbourhoodId || isMapAboveScreen) scrollToMap();
@@ -107,19 +103,17 @@ export default function App() {
   return (
     <>
       <div className="top-strip" />
-      <Hero hidden={isRegister} />
-      <Breadcrumb hidden={!isRegister} currentPage="Register" />
+      <Hero />
 
       <main>
         <MapSection
           ref={mapSectionRef}
-          hidden={isRegister}
           neighbourhood={neighbourhood}
           topic={topic}
           onToggleTopic={toggleTopic}
           onOpenBuilding={openBuilding}
         />
-        <Register hidden={!isRegister} onOpenBuilding={openBuilding} />
+        <Register onOpenBuilding={openBuilding} />
       </main>
 
       {openFile && (

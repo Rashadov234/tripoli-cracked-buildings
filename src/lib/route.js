@@ -4,7 +4,7 @@ import { neighbourhoodsById } from '../data/neighbourhoods.js';
  * The address after "#" decides what is shown:
  *   (nothing) or #map   the map
  *   #al-sweiqa          one neighbourhood (any id in data/neighbourhoods.js)
- *   #register           the register page
+ *   #register           the map, scrolled down to the register at the end
  *
  * Hash addresses need no server setup, so the site works on any static host.
  */

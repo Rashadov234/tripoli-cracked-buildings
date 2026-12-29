@@ -126,7 +126,7 @@ function RegisterRow({ building, onOpen }) {
   );
 }
 
-export default function Register({ hidden, onOpenBuilding }) {
+export default function Register({ onOpenBuilding }) {
   const sectionRef = useRef(null);
   const [filters, setFilters] = useState(noFilters);
   const [isExpanded, setIsExpanded] = useState(false);
@@ -145,7 +145,7 @@ export default function Register({ hidden, onOpenBuilding }) {
   };
 
   return (
-    <section className="register" ref={sectionRef} hidden={hidden}>
+    <section id="register" className="register" ref={sectionRef}>
       <div className="container">
         <h2 className="section-title">The full register</h2>
         <p className="section-intro">All 135 entries. Click a row to open the building's file.</p>

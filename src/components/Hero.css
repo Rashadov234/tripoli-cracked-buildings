@@ -6,7 +6,7 @@
 /* Title on the left, cards on the right. */
 .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 32px 48px;
   align-items: center;
   padding-block: 44px;
@@ -22,85 +22,84 @@
 .hero__cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: 14px;
+  margin: 0;
 }
 
-/* Styled like links to sub-pages: white card, arrow in the corner, lifts on hover. */
+/*
+ * Same look as the sub-page links on the ATI dashboard: no border, soft tint,
+ * everything centred under a round icon. Square, and not clickable.
+ */
 .hero-card {
-  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  min-height: 118px;
-  padding: 16px 44px 16px 16px;
-  border: 1px solid var(--line-strong);
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 1;
+  padding: 14px 12px;
   border-radius: 16px;
-  background: #fff;
-  color: var(--navy);
-  font: inherit;
-  text-align: left;
-  text-decoration: none;
-  cursor: pointer;
-  box-shadow: 0 2px 8px #1018280a;
-  transition:
-    border-color 0.2s,
-    box-shadow 0.2s,
-    transform 0.2s;
+  background: var(--tint);
+  text-align: center;
 }
 
-.hero-card:hover,
-.hero-card:focus-visible {
-  border-color: var(--accent-light);
-  box-shadow: 0 8px 22px #1018281a;
-  transform: translateY(-2px);
+.hero-card__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 4px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
 }
 
-.hero-card[aria-pressed='true'] {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px var(--accent);
+.hero-card__icon svg {
+  width: 24px;
+  height: 24px;
 }
 
+/* The figure, with the short gradient bar in front of it. */
 .hero-card__value {
-  font-size: clamp(26px, 2.4vw, 32px);
+  position: relative;
+  margin: 0;
+  padding-left: 12px;
+  color: var(--navy);
+  font-size: clamp(24px, 2.4vw, 30px);
   font-weight: 800;
-  line-height: 1;
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
+}
+
+.hero-card__value::before {
+  content: '';
+  position: absolute;
+  top: 0.12em;
+  bottom: 0.12em;
+  left: 0;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #0c9fc1 0%, #5bb2c6 100%);
+}
+
+/* The lead figure gets the filled icon and the accent number. */
+.hero-card--lead .hero-card__icon {
+  background: linear-gradient(135deg, #0c9fc1 0%, #5bb2c6 100%);
+  color: #fff;
+  box-shadow: 0 4px 12px #0c9fc124;
 }
 
 .hero-card--lead .hero-card__value {
   color: var(--accent);
 }
 
+/* Comes first in the markup, so screen readers say what the number counts; shown below it. */
 .hero-card__label {
+  order: 1;
+  max-width: 16ch;
   color: var(--muted);
   font-size: 14px;
-  line-height: 1.35;
-}
-
-.hero-card__arrow {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  color: var(--accent-deep);
-  font-size: 14px;
-  font-weight: 700;
-  transition:
-    background 0.2s,
-    color 0.2s,
-    transform 0.2s;
-}
-
-.hero-card:hover .hero-card__arrow,
-.hero-card:focus-visible .hero-card__arrow {
-  background: var(--accent-gradient-deep);
-  color: #fff;
-  transform: translateX(2px);
+  line-height: 1.3;
 }
 
 /* Title above the cards. */
@@ -115,13 +114,15 @@
   }
 }
 
-/* Two cards per row on phones. */
+/* Two per row on phones; the cards grow taller than square if a label needs it. */
 @media (max-width: 520px) {
   .hero__cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .hero-card {
-    min-height: 0;
+    aspect-ratio: auto;
+    min-height: 150px;
   }
 }

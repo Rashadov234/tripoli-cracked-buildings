@@ -1,50 +1,29 @@
-/* Frosted bar: the page shows through, blurred, as it scrolls underneath. */
+/* Same as the strip on the ATI dashboard: navy, 28px high, link at the end. */
 .site-bar {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  border-bottom: 1px solid #e3ebf1b3;
-  background: #ffffffb8;
-  box-shadow: 0 3px 14px #1018280f;
-  backdrop-filter: blur(14px) saturate(1.4);
-  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  height: 28px;
+  background: var(--navy);
 }
 
 .site-bar__inner {
   display: flex;
+  justify-content: flex-end;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  height: var(--site-bar-height);
+  gap: 6px;
+  height: 100%;
 }
 
-.site-bar__name {
-  overflow: hidden;
-  color: var(--navy);
-  font-size: 16px;
-  font-weight: 800;
-  text-decoration: none;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.site-bar__language {
-  flex: none;
-  padding: 5px 16px;
+.site-bar__link {
+  padding: 4px 10px;
   border-radius: 999px;
-  background: var(--accent-gradient-deep);
   color: #fff;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
+  line-height: 1;
   text-decoration: none;
-  box-shadow: 0 4px 12px #0c9fc124;
-  transition:
-    box-shadow 0.2s,
-    transform 0.2s;
+  transition: background 0.2s;
 }
 
-.site-bar__language:hover,
-.site-bar__language:focus-visible {
-  box-shadow: 0 6px 16px #0c9fc140;
-  transform: translateY(-1px);
+.site-bar__link:hover,
+.site-bar__link:focus-visible {
+  background: #ffffff29;
 }

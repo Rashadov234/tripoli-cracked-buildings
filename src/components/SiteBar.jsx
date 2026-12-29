@@ -1,18 +1,16 @@
 import { isArabic, otherLangHref, t } from '../i18n/index.js';
 import './SiteBar.css';
 
-/** Bar pinned to the top of the window: site name, and the switch to the other language. */
+/** Thin navy strip across the top of the page, with the switch to the other language at its end. */
 export default function SiteBar() {
   return (
-    <nav className="site-bar" aria-label={t('Site', 'الموقع')}>
+    <nav className="site-bar" aria-label={t('Language', 'اللغة')}>
       <div className="container site-bar__inner">
-        <span className="site-bar__name">
-          {t("Tripoli's cracked buildings", 'المباني المتصدّعة في طرابلس')}
-        </span>
         <a
-          className="site-bar__language"
+          className="site-bar__link"
           href={isArabic ? '/en/' : '/ar/'}
           lang={isArabic ? 'en' : 'ar'}
+          hrefLang={isArabic ? 'en' : 'ar'}
           // Keeps the reader's place (the part after "#") in the other language.
           onClick={(event) => {
             event.preventDefault();

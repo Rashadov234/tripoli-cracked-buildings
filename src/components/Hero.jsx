@@ -1,7 +1,7 @@
 import { buildings, countBuildings } from '../data/buildings.js';
 import { neighbourhoods } from '../data/neighbourhoods.js';
 import { allDemolitionTopic, heritageTopic, topicsById } from '../data/topics.js';
-import { isArabic, otherLangHref, t } from '../i18n/index.js';
+import { t } from '../i18n/index.js';
 import './Hero.css';
 
 /** Key figures beside the title, counted from the data. `color` tints the strip along the top. */
@@ -39,18 +39,6 @@ export default function Hero() {
     <header className="hero">
       <div className="container hero__inner">
         <div>
-          <a
-            className="hero__language"
-            href={isArabic ? '/en/' : '/ar/'}
-            lang={isArabic ? 'en' : 'ar'}
-            // Keeps the reader's place (the part after "#") in the other language.
-            onClick={(event) => {
-              event.preventDefault();
-              window.location.href = otherLangHref();
-            }}
-          >
-            {isArabic ? 'English' : 'العربية'}
-          </a>
           <h1>
             {t(
               'Tripoli listed 135 cracked buildings. For 40 of them, the notes are blank',

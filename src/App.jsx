@@ -4,6 +4,7 @@ import { BuildingIconSprite } from './components/BuildingIcon.jsx';
 import Hero from './components/Hero.jsx';
 import MapSection from './components/MapSection.jsx';
 import Register from './components/Register.jsx';
+import SiteBar from './components/SiteBar.jsx';
 import { neighbourhoodsById } from './data/neighbourhoods.js';
 import { topicsById } from './data/topics.js';
 import { prefersReducedMotion } from './lib/motion.js';
@@ -102,7 +103,7 @@ export default function App() {
 
   return (
     <>
-      <div className="top-strip" />
+      <SiteBar />
       <Hero />
 
       <main>

@@ -5,6 +5,7 @@
 
   /* Direction words for gradients, swapped on the Arabic page (see :dir(rtl) below). */
   --inline-end: right;
+  --site-bar-height: 56px;
   --slide-from: 18px;
 
   /* Text */
@@ -92,9 +93,9 @@ button {
 
 /* ---------- Layout ---------- */
 
-.top-strip {
-  height: 28px;
-  background: var(--navy);
+/* Sections scrolled into view stop below the bar pinned to the top. */
+section {
+  scroll-margin-top: var(--site-bar-height);
 }
 
 .container {

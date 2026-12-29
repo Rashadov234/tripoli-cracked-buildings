@@ -157,13 +157,50 @@
 
 /* ---------- Phones: each row becomes a block ---------- */
 
+/* Phones: each row becomes a compact card, the filters a 2 by 2 grid. */
 @media (max-width: 700px) {
+  .register {
+    margin-top: 8px;
+    padding-block: 32px;
+  }
+
+  .register__filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 14px 0 10px;
+  }
+
+  .register__filters select {
+    min-height: 42px;
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+
+  .register__filters .pill {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+
+  .register__search {
+    margin-bottom: 14px;
+  }
+
+  .register__search input {
+    min-height: 48px;
+    font-size: 15px;
+  }
+
   .register thead {
     display: none;
   }
 
+  /* Property number on top, then neighbourhood and heritage on one line, then status and notes. */
   .register tr {
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 8px;
     padding: 12px 0;
     border-bottom: 1px solid var(--line-strong);
   }
@@ -177,6 +214,21 @@
 
   .register td:first-child {
     display: none;
+  }
+
+  .register td:nth-child(2),
+  .register td:nth-child(5),
+  .register td:nth-child(6) {
+    flex-basis: 100%;
+  }
+
+  .register td:nth-child(4):empty {
+    display: none;
+  }
+
+  .register td:nth-child(6) {
+    margin-top: 2px;
+    font-size: 14px;
   }
 
   .register td:nth-child(2) button {

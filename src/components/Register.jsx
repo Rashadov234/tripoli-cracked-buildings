@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { buildings, reports } from '../data/buildings.js';
 import { neighbourhoods, neighbourhoodsById } from '../data/neighbourhoods.js';
 import { statuses, statusesById } from '../data/statuses.js';
+import { useMediaQuery } from '../hooks/useMediaQuery.js';
 import { t } from '../i18n/index.js';
 import { BuildingIcon } from './BuildingIcon.jsx';
 import './Register.css';
@@ -30,6 +31,9 @@ function matchesFilters(building, filters) {
 }
 
 function RegisterFilters({ filters, onChange, onReset }) {
+  // The full hint does not fit in the search box on a phone.
+  const isPhone = useMediaQuery('(max-width: 520px)');
+
   // Each field is named after the filter it controls.
   const handleChange = ({ target }) => onChange({ ...filters, [target.name]: target.value });
 
@@ -102,10 +106,14 @@ function RegisterFilters({ filters, onChange, onReset }) {
         <input
           name="search"
           type="search"
-          placeholder={t(
-            'Search by property number, neighbourhood, status or note',
-            'ابحث برقم العقار أو الحي أو الحالة أو الملاحظات',
-          )}
+          placeholder={
+            isPhone
+              ? t('Search number, area, status, note', 'ابحث بالرقم أو الحي أو الحالة')
+              : t(
+                  'Search by property number, neighbourhood, status or note',
+                  'ابحث برقم العقار أو الحي أو الحالة أو الملاحظات',
+                )
+          }
           aria-label={t('Search the register', 'البحث في السجل')}
           value={filters.search}
           onChange={handleChange}

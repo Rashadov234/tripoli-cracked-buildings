@@ -54,7 +54,7 @@ export const demolitionAndRepairTopic = {
   matches: (building) => building.hasDemolitionAndRepair,
 };
 
-/** Counted in the key figures at the top of the page; not one of the topic buttons. */
+/** Only reachable from the "43" card at the top of the page. */
 export const allDemolitionTopic = {
   id: 'all-demolition',
   label: 'Ordered or already demolished',

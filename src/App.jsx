@@ -7,7 +7,7 @@ import Register from './components/Register.jsx';
 import { neighbourhoodsById } from './data/neighbourhoods.js';
 import { topicsById } from './data/topics.js';
 import { prefersReducedMotion } from './lib/motion.js';
-import { MAP_HASH, readRoute } from './lib/route.js';
+import { MAP_HASH, REGISTER_HASH, readRoute } from './lib/route.js';
 
 /*
  * App owns the state shared between sections:
@@ -81,6 +81,14 @@ export default function App() {
     setTimeout(scrollToMap, 30);
   };
 
+  /** Moves to the map or the register, scrolling there even if the address is already set. */
+  const goTo = (hash) => {
+    if (window.location.hash !== hash) window.location.hash = hash;
+    const target =
+      hash === REGISTER_HASH ? document.getElementById('register') : mapSectionRef.current;
+    setTimeout(() => scrollIntoView(target), 30);
+  };
+
   const toggleTopic = (id) => setTopicId((current) => (current === id ? null : id));
 
   /** `originRect` is where the clicked icon sits; the large drawing grows out of it. */
@@ -103,7 +111,7 @@ export default function App() {
   return (
     <>
       <div className="top-strip" />
-      <Hero />
+      <Hero activeTopicId={topicId} onShowTopic={showTopicOnMap} onGoTo={goTo} />
 
       <main>
         <MapSection

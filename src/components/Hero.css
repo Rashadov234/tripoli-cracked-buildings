@@ -26,16 +26,14 @@
   margin: 0;
 }
 
-/* White card with a coloured strip along the top that fades out. Square, not clickable. */
+/* White card with a coloured strip along the top that fades out. Sized to its text, not clickable. */
 .hero-card {
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
   gap: 6px;
-  aspect-ratio: 1;
   overflow: hidden;
-  padding: 20px 18px 18px;
+  padding: 18px 16px 14px;
   border: 1px solid var(--line-strong);
   border-radius: 16px;
   background: #fff;
@@ -79,15 +77,10 @@
   }
 }
 
-/* Two per row on phones; a card grows taller than square if its label needs it. */
+/* Two per row on phones. */
 @media (max-width: 520px) {
   .hero__cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
-  }
-
-  .hero-card {
-    aspect-ratio: auto;
-    min-height: 140px;
   }
 }

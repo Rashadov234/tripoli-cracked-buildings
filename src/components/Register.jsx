@@ -19,8 +19,12 @@ function matchesFilters(building, filters) {
     (!filters.reportNumber || building.reportNumber === Number(filters.reportNumber)) &&
     (!filters.heritage || building.isHeritage === (filters.heritage === 'yes')) &&
     (!search ||
-      building.propertyNumber.toLowerCase().includes(search) ||
-      building.notes.toLowerCase().includes(search))
+      [
+        building.propertyNumber,
+        building.notes,
+        neighbourhoodsById[building.neighbourhoodId].name,
+        statusesById[building.statusId].label,
+      ].some((text) => text.toLowerCase().includes(search)))
   );
 }
 
@@ -29,73 +33,81 @@ function RegisterFilters({ filters, onChange, onReset }) {
   const handleChange = ({ target }) => onChange({ ...filters, [target.name]: target.value });
 
   return (
-    <div className="register__filters">
-      <select
-        name="neighbourhoodId"
-        aria-label="Neighbourhood"
-        value={filters.neighbourhoodId}
-        onChange={handleChange}
-      >
-        <option value="">All neighbourhoods</option>
-        {neighbourhoods.map(({ id, name, buildings: { length } }) => (
-          <option key={id} value={id}>
-            {name} ({length})
-          </option>
-        ))}
-      </select>
+    <>
+      <label className="register__search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input
+          name="search"
+          type="search"
+          placeholder="Search by property number, neighbourhood, status or note"
+          aria-label="Search the register"
+          value={filters.search}
+          onChange={handleChange}
+        />
+      </label>
 
-      <select
-        name="statusId"
-        aria-label="Status"
-        value={filters.statusId}
-        onChange={handleChange}
-      >
-        <option value="">All statuses</option>
-        {statuses.map(({ id, officialLabel }) => (
-          <option key={id} value={id}>
-            {officialLabel}
-          </option>
-        ))}
-      </select>
+      <div className="register__filters">
+        <select
+          name="neighbourhoodId"
+          aria-label="Neighbourhood"
+          value={filters.neighbourhoodId}
+          onChange={handleChange}
+        >
+          <option value="">All neighbourhoods</option>
+          {neighbourhoods.map(({ id, name, buildings: { length } }) => (
+            <option key={id} value={id}>
+              {name} ({length})
+            </option>
+          ))}
+        </select>
 
-      <select
-        name="reportNumber"
-        aria-label="Engineering report"
-        value={filters.reportNumber}
-        onChange={handleChange}
-      >
-        <option value="">All engineering reports</option>
-        {reports.map(({ number, count }) => (
-          <option key={number} value={number}>
-            Report {number} ({count})
-          </option>
-        ))}
-      </select>
+        <select
+          name="statusId"
+          aria-label="Status"
+          value={filters.statusId}
+          onChange={handleChange}
+        >
+          <option value="">All statuses</option>
+          {statuses.map(({ id, officialLabel }) => (
+            <option key={id} value={id}>
+              {officialLabel}
+            </option>
+          ))}
+        </select>
 
-      <select
-        name="heritage"
-        aria-label="Heritage"
-        value={filters.heritage}
-        onChange={handleChange}
-      >
-        <option value="">All buildings</option>
-        <option value="yes">Heritage only (P1)</option>
-        <option value="no">Non-heritage only</option>
-      </select>
+        <select
+          name="reportNumber"
+          aria-label="Engineering report"
+          value={filters.reportNumber}
+          onChange={handleChange}
+        >
+          <option value="">All engineering reports</option>
+          {reports.map(({ number, count }) => (
+            <option key={number} value={number}>
+              Report {number} ({count})
+            </option>
+          ))}
+        </select>
 
-      <input
-        name="search"
-        type="search"
-        placeholder="Property number or note"
-        aria-label="Search property number or note"
-        value={filters.search}
-        onChange={handleChange}
-      />
+        <select
+          name="heritage"
+          aria-label="Heritage"
+          value={filters.heritage}
+          onChange={handleChange}
+        >
+          <option value="">All buildings</option>
+          <option value="yes">Heritage only (P1)</option>
+          <option value="no">Non-heritage only</option>
+        </select>
 
-      <button className="pill" onClick={onReset}>
-        Reset
-      </button>
-    </div>
+        <button className="pill" onClick={onReset}>
+          Reset
+        </button>
+      </div>
+    </>
   );
 }
 
@@ -156,7 +168,7 @@ export default function Register({ onOpenBuilding }) {
           onReset={() => changeFilters(noFilters)}
         />
 
-        <p className="register__count" aria-live="polite">
+        <p className="visually-hidden" aria-live="polite">
           {`${matching.length} of ${buildings.length} buildings`}
         </p>
 

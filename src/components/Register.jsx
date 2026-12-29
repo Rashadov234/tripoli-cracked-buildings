@@ -34,21 +34,6 @@ function RegisterFilters({ filters, onChange, onReset }) {
 
   return (
     <>
-      <label className="register__search">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="11" cy="11" r="7" />
-          <path d="m20 20-3.5-3.5" />
-        </svg>
-        <input
-          name="search"
-          type="search"
-          placeholder="Search by property number, neighbourhood, status or note"
-          aria-label="Search the register"
-          value={filters.search}
-          onChange={handleChange}
-        />
-      </label>
-
       <div className="register__filters">
         <select
           name="neighbourhoodId"
@@ -107,6 +92,21 @@ function RegisterFilters({ filters, onChange, onReset }) {
           Reset
         </button>
       </div>
+
+      <label className="register__search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input
+          name="search"
+          type="search"
+          placeholder="Search by property number, neighbourhood, status or note"
+          aria-label="Search the register"
+          value={filters.search}
+          onChange={handleChange}
+        />
+      </label>
     </>
   );
 }

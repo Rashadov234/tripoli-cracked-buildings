@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { buildings, reports } from '../data/buildings.js';
 import { neighbourhoods, neighbourhoodsById } from '../data/neighbourhoods.js';
 import { statuses, statusesById } from '../data/statuses.js';
+import { t } from '../i18n/index.js';
 import { BuildingIcon } from './BuildingIcon.jsx';
 import './Register.css';
 
@@ -21,7 +22,7 @@ function matchesFilters(building, filters) {
     (!search ||
       [
         building.propertyNumber,
-        building.notes,
+        building.shownNotes,
         neighbourhoodsById[building.neighbourhoodId].name,
         statusesById[building.statusId].label,
       ].some((text) => text.toLowerCase().includes(search)))
@@ -37,11 +38,11 @@ function RegisterFilters({ filters, onChange, onReset }) {
       <div className="register__filters">
         <select
           name="neighbourhoodId"
-          aria-label="Neighbourhood"
+          aria-label={t('Neighbourhood', 'الحي')}
           value={filters.neighbourhoodId}
           onChange={handleChange}
         >
-          <option value="">All neighbourhoods</option>
+          <option value="">{t('All neighbourhoods', 'كل الأحياء')}</option>
           {neighbourhoods.map(({ id, name, buildings: { length } }) => (
             <option key={id} value={id}>
               {name} ({length})
@@ -51,11 +52,11 @@ function RegisterFilters({ filters, onChange, onReset }) {
 
         <select
           name="statusId"
-          aria-label="Status"
+          aria-label={t('Status', 'الحالة')}
           value={filters.statusId}
           onChange={handleChange}
         >
-          <option value="">All statuses</option>
+          <option value="">{t('All statuses', 'كل الحالات')}</option>
           {statuses.map(({ id, officialLabel }) => (
             <option key={id} value={id}>
               {officialLabel}
@@ -65,31 +66,31 @@ function RegisterFilters({ filters, onChange, onReset }) {
 
         <select
           name="reportNumber"
-          aria-label="Engineering report"
+          aria-label={t('Engineering report', 'التقرير الهندسي')}
           value={filters.reportNumber}
           onChange={handleChange}
         >
-          <option value="">All engineering reports</option>
+          <option value="">{t('All engineering reports', 'كل التقارير الهندسية')}</option>
           {reports.map(({ number, count }) => (
             <option key={number} value={number}>
-              Report {number} ({count})
+              {t('Report', 'التقرير')} {number} ({count})
             </option>
           ))}
         </select>
 
         <select
           name="heritage"
-          aria-label="Heritage"
+          aria-label={t('Heritage', 'تراثي')}
           value={filters.heritage}
           onChange={handleChange}
         >
-          <option value="">All buildings</option>
-          <option value="yes">Heritage only (P1)</option>
-          <option value="no">Non-heritage only</option>
+          <option value="">{t('All buildings', 'كل المباني')}</option>
+          <option value="yes">{t('Heritage only (P1)', 'التراثية فقط (P1)')}</option>
+          <option value="no">{t('Non-heritage only', 'غير التراثية فقط')}</option>
         </select>
 
         <button className="pill" onClick={onReset}>
-          Reset
+          {t('Reset', 'إعادة ضبط')}
         </button>
       </div>
 
@@ -101,8 +102,11 @@ function RegisterFilters({ filters, onChange, onReset }) {
         <input
           name="search"
           type="search"
-          placeholder="Search by property number, neighbourhood, status or note"
-          aria-label="Search the register"
+          placeholder={t(
+            'Search by property number, neighbourhood, status or note',
+            'ابحث برقم العقار أو الحي أو الحالة أو الملاحظات',
+          )}
+          aria-label={t('Search the register', 'البحث في السجل')}
           value={filters.search}
           onChange={handleChange}
         />
@@ -126,14 +130,14 @@ function RegisterRow({ building, onOpen }) {
         </button>
       </td>
       <td>{neighbourhoodsById[building.neighbourhoodId].name}</td>
-      <td>{building.isHeritage && <span className="badge">Heritage</span>}</td>
+      <td>{building.isHeritage && <span className="badge">{t('Heritage', 'تراثي')}</span>}</td>
       <td>
         <span className="register__status">
           <BuildingIcon statusId={building.statusId} isHeritage={building.isHeritage} />
           {statusesById[building.statusId].label}
         </span>
       </td>
-      <td>{building.notes || 'Blank'}</td>
+      <td>{building.shownNotes || t('Blank', 'فارغة')}</td>
     </tr>
   );
 }
@@ -159,8 +163,13 @@ export default function Register({ onOpenBuilding }) {
   return (
     <section id="register" className="register" ref={sectionRef}>
       <div className="container">
-        <h2 className="section-title">The full register</h2>
-        <p className="section-intro">All 135 entries. Click a row to open the building's file.</p>
+        <h2 className="section-title">{t('The full register', 'السجل الكامل')}</h2>
+        <p className="section-intro">
+          {t(
+            "All 135 entries. Click a row to open the building's file.",
+            'كل البنود الـ135. اضغط على أي صف لفتح ملف المبنى.',
+          )}
+        </p>
 
         <RegisterFilters
           filters={filters}
@@ -169,19 +178,22 @@ export default function Register({ onOpenBuilding }) {
         />
 
         <p className="visually-hidden" aria-live="polite">
-          {`${matching.length} of ${buildings.length} buildings`}
+          {t(
+            `${matching.length} of ${buildings.length} buildings`,
+            `${matching.length} من أصل ${buildings.length} مبنى`,
+          )}
         </p>
 
         <div className="panel">
           <table>
             <thead>
               <tr>
-                <th>Item</th>
-                <th>Property no.</th>
-                <th>Neighbourhood</th>
-                <th>Heritage</th>
-                <th>Status</th>
-                <th>Notes</th>
+                <th>{t('Item', 'البند')}</th>
+                <th>{t('Property no.', 'رقم العقار')}</th>
+                <th>{t('Neighbourhood', 'الحي')}</th>
+                <th>{t('Heritage', 'تراثي')}</th>
+                <th>{t('Status', 'الحالة')}</th>
+                <th>{t('Notes', 'الملاحظات')}</th>
               </tr>
             </thead>
             <tbody>
@@ -195,7 +207,12 @@ export default function Register({ onOpenBuilding }) {
               {matching.length === 0 && (
                 <tr>
                   <td />
-                  <td colSpan="5">No building matches. Try fewer filters.</td>
+                  <td colSpan="5">
+                    {t(
+                      'No building matches. Try fewer filters.',
+                      'لا يوجد مبنى مطابق. جرّب عدداً أقل من الفلاتر.',
+                    )}
+                  </td>
                 </tr>
               )}
             </tbody>
@@ -204,7 +221,9 @@ export default function Register({ onOpenBuilding }) {
 
         {matching.length > PREVIEW_ROWS && (
           <button className="pill register__more" onClick={toggleExpanded}>
-            {isExpanded ? 'Show fewer' : `Show all ${matching.length}`}
+            {isExpanded
+              ? t('Show fewer', 'عرض أقل')
+              : t(`Show all ${matching.length}`, `عرض الكل (${matching.length})`)}
           </button>
         )}
       </div>

@@ -8,24 +8,13 @@ import './MapSection.css';
  * The interactive map: heading, topic buttons and the stage with all buildings.
  * With a `neighbourhood` it shows only that neighbourhood, close up.
  */
-export default function MapSection({
-  ref,
-  neighbourhood,
-  topic,
-  onToggleTopic,
-  onOpenBuilding,
-}) {
+export default function MapSection({ ref, neighbourhood, topic, onToggleTopic, onOpenBuilding }) {
   // 'map' or 'stacks' ("By Neighbourhood").
   const [view, setView] = useState('map');
 
   return (
     <section className="container map-section" ref={ref}>
-      <MapHeading
-        neighbourhood={neighbourhood}
-        topic={topic}
-        view={view}
-        onChangeView={setView}
-      />
+      <MapHeading neighbourhood={neighbourhood} topic={topic} view={view} onChangeView={setView} />
       <TopicFilter
         neighbourhood={neighbourhood}
         activeTopicId={topic?.id}

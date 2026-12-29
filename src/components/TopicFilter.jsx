@@ -1,6 +1,7 @@
 import { buildings as allBuildings } from '../data/buildings.js';
 import { demolitionAndRepairTopic, heritageTopic, statusTopics } from '../data/topics.js';
 import { BuildingIcon, DemolitionAndRepairIcon, HeritageIcon } from './BuildingIcon.jsx';
+import { t } from '../i18n/index.js';
 import './TopicFilter.css';
 
 /** The row of buttons that light up one topic at a time. Clicking the active one turns it off. */
@@ -24,7 +25,7 @@ export default function TopicFilter({ neighbourhood, activeTopicId, onToggleTopi
   };
 
   return (
-    <div className="topic-filter" role="group" aria-label="Highlight a status">
+    <div className="topic-filter" role="group" aria-label={t('Highlight a status', 'إبراز حالة')}>
       {statusTopics.map((topic) => renderButton(topic, <BuildingIcon statusId={topic.id} />))}
       {renderButton(heritageTopic, <HeritageIcon />)}
       {renderButton(demolitionAndRepairTopic, <DemolitionAndRepairIcon />)}

@@ -1,0 +1,7 @@
+{
+  "redirects": [{ "source": "/", "destination": "/en/", "permanent": false }],
+  "rewrites": [
+    { "source": "/:lang(en|ar)", "destination": "/index.html" },
+    { "source": "/:lang(en|ar)/:path*", "destination": "/index.html" }
+  ]
+}

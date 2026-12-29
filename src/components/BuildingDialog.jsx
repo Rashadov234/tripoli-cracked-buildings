@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef } from 'react';
 import { buildings as allBuildings, countBuildings } from '../data/buildings.js';
 import { neighbourhoodsById } from '../data/neighbourhoods.js';
 import { statusesById } from '../data/statuses.js';
+import { isArabic, t } from '../i18n/index.js';
 import { prefersReducedMotion } from '../lib/motion.js';
 import { splitIntoSentences } from '../lib/notes.js';
 import { neighbourhoodHash } from '../lib/route.js';
@@ -29,11 +30,12 @@ function growFrom(originRect, drawing, figure) {
   };
 }
 
-/** Slides the drawing in from the side the reader is heading to. */
+/** Slides the drawing in from the side the reader is heading to. Arabic reads the other way. */
 function slideFrom(direction, drawing) {
+  const side = isArabic ? -direction : direction;
   drawing.animate(
     [
-      { transform: `translateX(${direction * 60}px)`, opacity: 0 },
+      { transform: `translateX(${side * 60}px)`, opacity: 0 },
       { transform: 'none', opacity: 1 },
     ],
     { duration: 380, easing: 'ease-out' },
@@ -44,7 +46,7 @@ function Facts({ building, neighbourhood, status }) {
   return (
     <div className="slide-in">
       <h2 id="building-dialog-title">
-        Property <bdi>{building.propertyNumber}</bdi>
+        {t('Property', 'العقار')} <bdi>{building.propertyNumber}</bdi>
       </h2>
       <div className="building-dialog__badges">
         <span
@@ -54,20 +56,27 @@ function Facts({ building, neighbourhood, status }) {
         >
           {status.label}
         </span>
-        {building.isHeritage && <span className="badge">Heritage zone (P1)</span>}
+        {building.isHeritage && (
+          <span className="badge">{t('Heritage zone (P1)', 'منطقة تراثية (P1)')}</span>
+        )}
       </div>
       <dl>
         <div>
-          <dt>Neighbourhood</dt>
+          <dt>{t('Neighbourhood', 'الحي')}</dt>
           <dd>{neighbourhood.name}</dd>
         </div>
         <div>
-          <dt>Heritage zone</dt>
-          <dd>{building.isHeritage ? 'Yes (P1)' : 'No'}</dd>
+          <dt>{t('Heritage zone', 'منطقة تراثية')}</dt>
+          <dd>{building.isHeritage ? t('Yes (P1)', 'نعم (P1)') : t('No', 'لا')}</dd>
         </div>
         <div>
-          <dt>In the letter</dt>
-          <dd>{`Item ${building.item} of ${allBuildings.length}`}</dd>
+          <dt>{t('In the letter', 'في الكتاب')}</dt>
+          <dd>
+            {t(
+              `Item ${building.item} of ${allBuildings.length}`,
+              `البند ${building.item} من ${allBuildings.length}`,
+            )}
+          </dd>
         </div>
       </dl>
     </div>
@@ -78,7 +87,9 @@ function Notes({ notes }) {
   if (!notes) {
     return (
       <div className="building-dialog__blank-notes">
-        <span>The notes for this building are blank</span>
+        <span>
+          {t('The notes for this building are blank', 'خانة الملاحظات لهذا المبنى فارغة')}
+        </span>
       </div>
     );
   }
@@ -137,9 +148,13 @@ export default function BuildingDialog({
     if (event.target === dialogRef.current) close();
   };
 
+  // "Next" points the way the text reads: right in English, left in Arabic.
+  const nextKey = isArabic ? 'ArrowLeft' : 'ArrowRight';
+  const previousKey = isArabic ? 'ArrowRight' : 'ArrowLeft';
+
   const handleKeyDown = (event) => {
-    if (event.key === 'ArrowRight') onStep(1);
-    if (event.key === 'ArrowLeft') onStep(-1);
+    if (event.key === nextKey) onStep(1);
+    if (event.key === previousKey) onStep(-1);
   };
 
   const showNeighbourhood = () => {
@@ -162,14 +177,19 @@ export default function BuildingDialog({
       onKeyDown={handleKeyDown}
     >
       <div className="building-dialog__bar">
-        <p>{`${buildings.indexOf(building) + 1} of ${buildings.length}`}</p>
-        <button aria-label="Previous building" onClick={() => onStep(-1)}>
-          ←
+        <p>
+          {t(
+            `${buildings.indexOf(building) + 1} of ${buildings.length}`,
+            `${buildings.indexOf(building) + 1} من ${buildings.length}`,
+          )}
+        </p>
+        <button aria-label={t('Previous building', 'المبنى السابق')} onClick={() => onStep(-1)}>
+          {isArabic ? '→' : '←'}
         </button>
-        <button aria-label="Next building" onClick={() => onStep(1)}>
-          →
+        <button aria-label={t('Next building', 'المبنى التالي')} onClick={() => onStep(1)}>
+          {isArabic ? '←' : '→'}
         </button>
-        <button aria-label="Close" onClick={close}>
+        <button aria-label={t('Close', 'إغلاق')} onClick={close}>
           ✕
         </button>
       </div>
@@ -188,15 +208,21 @@ export default function BuildingDialog({
         <div className="building-dialog__info" key={building.item}>
           <Facts building={building} neighbourhood={neighbourhood} status={status} />
 
-          <h3>What the letter says</h3>
-          <Notes notes={building.notes} />
+          <h3>{t('What the letter says', 'ما يقوله الكتاب')}</h3>
+          <Notes notes={building.shownNotes} />
 
           <div className="building-dialog__links">
             <button className="pill" onClick={showNeighbourhood}>
-              {`All ${neighbourhood.buildings.length} in ${neighbourhood.name}`}
+              {t(
+                `All ${neighbourhood.buildings.length} in ${neighbourhood.name}`,
+                `كل المباني في ${neighbourhood.name} (${neighbourhood.buildings.length})`,
+              )}
             </button>
             <button className="pill" onClick={showStatus}>
-              {`All ${statusCount}: ${status.label.toLowerCase()}`}
+              {t(
+                `All ${statusCount}: ${status.label.toLowerCase()}`,
+                `كل المباني: ${status.label} (${statusCount})`,
+              )}
             </button>
           </div>
         </div>

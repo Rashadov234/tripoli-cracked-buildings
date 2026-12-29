@@ -3,6 +3,10 @@
 :root {
   color-scheme: light only;
 
+  /* Direction words for gradients, swapped on the Arabic page (see :dir(rtl) below). */
+  --inline-end: right;
+  --slide-from: 18px;
+
   /* Text */
   --navy: #1e3a5f;
   --body: #475569;
@@ -123,7 +127,7 @@ button {
 
 .section-title {
   position: relative;
-  padding-left: 15px;
+  padding-inline-start: 15px;
   font-size: clamp(25px, 3.2vw, 36px);
 }
 
@@ -132,7 +136,7 @@ button {
   position: absolute;
   top: 0.16em;
   bottom: 0.16em;
-  left: 0;
+  inset-inline-start: 0;
   width: 4px;
   border-radius: 4px;
   background: linear-gradient(180deg, var(--accent), var(--accent-light));
@@ -201,7 +205,7 @@ button {
 @keyframes slide-in {
   from {
     opacity: 0;
-    transform: translateX(18px);
+    transform: translateX(var(--slide-from));
   }
 }
 
@@ -218,4 +222,11 @@ button {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------- Arabic: right to left ---------- */
+
+[dir='rtl'] {
+  --inline-end: left;
+  --slide-from: -18px;
 }

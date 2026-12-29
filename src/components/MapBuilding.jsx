@@ -1,17 +1,18 @@
 import { neighbourhoodsById } from '../data/neighbourhoods.js';
 import { statusesById } from '../data/statuses.js';
+import { t } from '../i18n/index.js';
 import { BuildingIcon } from './BuildingIcon.jsx';
 import './MapBuilding.css';
 
 const describe = ({ propertyNumber, neighbourhoodId, statusId, isHeritage }) =>
   [
-    `Property ${propertyNumber}`,
+    t(`Property ${propertyNumber}`, `العقار ${propertyNumber}`),
     neighbourhoodsById[neighbourhoodId].name,
     statusesById[statusId].label,
-    isHeritage && 'heritage',
+    isHeritage && t('heritage', 'تراثي'),
   ]
     .filter(Boolean)
-    .join(', ');
+    .join(t(', ', '، '));
 
 function toTransform(placement, exitPlacement) {
   if (placement) {

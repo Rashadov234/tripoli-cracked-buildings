@@ -1,3 +1,5 @@
+import { isArabic } from '../i18n/index.js';
+
 /*
  * Helpers that read the free-text notes of a building.
  * What they find is our reading of the letter, not an official category.
@@ -15,8 +17,11 @@ export function findReportNumber(notes) {
   return match ? Number(match[1]) : null;
 }
 
-/** Splits notes into sentences, without breaking on "Eng.", "No.", "Co." or "ref.". */
+/**
+ * Splits notes into sentences. In English it does not break on "Eng.", "No.", "Co." or "ref.".
+ * Arabic notes have no such abbreviations, and no capital letters to look for.
+ */
 export const splitIntoSentences = (notes) =>
   notes
-    .split(/(?<!\b(?:Eng|No|Co|ref))\.\s+(?=[A-Z])/)
+    .split(isArabic ? /\.\s+/ : /(?<!\b(?:Eng|No|Co|ref))\.\s+(?=[A-Z])/)
     .map((sentence) => sentence.replace(/\.$/, ''));

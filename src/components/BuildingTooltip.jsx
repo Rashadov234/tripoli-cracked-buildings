@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from 'react';
 import { neighbourhoodsById } from '../data/neighbourhoods.js';
 import { statusesById } from '../data/statuses.js';
+import { t } from '../i18n/index.js';
 import './BuildingTooltip.css';
 
 const GAP = 8;
@@ -31,12 +32,12 @@ export default function BuildingTooltip({ building, anchorRect, isVisible = fals
       {building && (
         <>
           <b>
-            Property <bdi>{building.propertyNumber}</bdi>
+            {t('Property', 'العقار')} <bdi>{building.propertyNumber}</bdi>
           </b>
           <br />
           {neighbourhoodsById[building.neighbourhoodId].name} ·{' '}
           {statusesById[building.statusId].label}
-          {building.isHeritage && ' · heritage'}
+          {building.isHeritage && t(' · heritage', ' · تراثي')}
         </>
       )}
     </div>

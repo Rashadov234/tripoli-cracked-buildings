@@ -1,19 +1,16 @@
+import { t } from '../i18n/index.js';
 import { neighbourhoodHash } from '../lib/route.js';
 import './MapLabels.css';
 
 const position = ({ left, top, width }) => ({ left, top, width });
 
-/** Link under a neighbourhood. With a topic on, the count reads "9 of 25". */
+/** Link under a neighbourhood. With a topic on, the count reads "9 of 25" ("9 من 25"). */
 function NeighbourhoodLabel({ group, view, topic }) {
   const { neighbourhood } = group;
   const total = neighbourhood.buildings.length;
   const count = topic ? neighbourhood.buildings.filter(topic.matches).length : total;
 
-  const className = [
-    'map-label',
-    `map-label--${view}`,
-    count === 0 && 'map-label--no-match',
-  ]
+  const className = ['map-label', `map-label--${view}`, count === 0 && 'map-label--no-match']
     .filter(Boolean)
     .join(' ');
 
@@ -21,12 +18,12 @@ function NeighbourhoodLabel({ group, view, topic }) {
     <a className={className} href={neighbourhoodHash(neighbourhood.id)} style={position(group)}>
       <b className="map-label__count">
         {count}
-        {topic && <small>{` of ${total}`}</small>}
+        {topic && <small>{t(` of ${total}`, ` من ${total}`)}</small>}
       </b>{' '}
       <span className="map-label__name">
         {view === 'map' ? neighbourhood.mapName : neighbourhood.name}
       </span>
-      {view === 'stacks' && <span className="map-label__open">Open</span>}
+      {view === 'stacks' && <span className="map-label__open">{t('Open', 'فتح')}</span>}
     </a>
   );
 }

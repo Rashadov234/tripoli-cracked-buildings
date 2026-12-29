@@ -1,3 +1,5 @@
+import { t } from '../i18n/index.js';
+
 /*
  * The eight statuses, in the order used across the site
  * (filter buttons, stacks on the map, register filter).
@@ -9,50 +11,50 @@
 export const statuses = [
   {
     id: 'demolished',
-    label: 'Demolished',
-    officialLabel: 'Demolished (Executed)',
+    label: t('Demolished', 'مُهدَّم'),
+    officialLabel: t('Demolished (Executed)', 'مُهدَّم (مُنفَّذ)'),
     color: '#8f2f2f',
   },
   {
     id: 'demolition',
-    label: 'Demolition ordered or proposed',
-    officialLabel: 'Demolition Ordered/Proposed',
+    label: t('Demolition ordered or proposed', 'هدم مقرَّر أو مقترح'),
+    officialLabel: t('Demolition Ordered/Proposed', 'هدم مقرَّر/مقترح'),
     color: '#c65a5a',
   },
   {
     id: 'testing',
-    label: 'Testing required',
-    officialLabel: 'Testing Required',
+    label: t('Testing required', 'يتطلّب فحوصات'),
+    officialLabel: t('Testing Required', 'يتطلّب فحوصات'),
     color: '#e08a00',
   },
   {
     id: 'evacuation',
-    label: 'Evacuation only',
-    officialLabel: 'Evacuation Only',
+    label: t('Evacuation only', 'إخلاء فقط'),
+    officialLabel: t('Evacuation Only', 'إخلاء فقط'),
     color: '#8a76c9',
   },
   {
     id: 'restoration',
-    label: 'Under restoration',
-    officialLabel: 'Reinforcement & Restoration (In Progress)',
+    label: t('Under restoration', 'قيد الترميم'),
+    officialLabel: t('Reinforcement & Restoration (In Progress)', 'تدعيم وترميم (قيد التنفيذ)'),
     color: '#3f9d6d',
   },
   {
     id: 'violation',
-    label: 'Violation notice',
-    officialLabel: 'Violation / Notice',
+    label: t('Violation notice', 'إنذار مخالفة'),
+    officialLabel: t('Violation / Notice', 'مخالفة / إنذار'),
     color: '#1e3a5f',
   },
   {
     id: 'denied',
-    label: 'Inspection denied',
-    officialLabel: 'Inspection Denied',
+    label: t('Inspection denied', 'تعذّر الكشف'),
+    officialLabel: t('Inspection Denied', 'تعذّر الكشف'),
     color: '#64748b',
   },
   {
     id: 'blank',
-    label: 'No notes',
-    officialLabel: 'No Notes',
+    label: t('No notes', 'بلا ملاحظات'),
+    officialLabel: t('No Notes', 'بلا ملاحظات'),
     color: '#8fa3b5',
   },
 ];

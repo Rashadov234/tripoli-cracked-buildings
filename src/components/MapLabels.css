@@ -72,7 +72,7 @@ a.map-label:hover {
   padding: 0 0 4px;
   border-bottom: 2px solid var(--line-strong);
   border-radius: 0;
-  text-align: left;
+  text-align: start;
 }
 
 .map-label--status .map-label__count {

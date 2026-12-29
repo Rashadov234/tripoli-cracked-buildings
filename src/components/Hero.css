@@ -3,7 +3,7 @@
   background: linear-gradient(135deg, #f2fafc 0%, #fff 55%);
 }
 
-/* Title on the left, cards on the right. */
+/* Title first, cards after it (on the right in English, on the left in Arabic). */
 .hero__inner {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -15,6 +15,26 @@
 .hero h1 {
   font-size: clamp(30px, 3.6vw, 46px);
   line-height: 1.1;
+}
+
+/* Link to the same page in the other language, above the title. */
+.hero__language {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-deep);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.hero__language:hover,
+.hero__language:focus-visible {
+  border-color: var(--accent);
 }
 
 /* ---------- Cards ---------- */
@@ -45,7 +65,7 @@
   position: absolute;
   inset: 0 0 auto;
   height: 4px;
-  background: linear-gradient(to right, var(--card-color), transparent);
+  background: linear-gradient(to var(--inline-end), var(--card-color), transparent);
 }
 
 .hero-card__value {

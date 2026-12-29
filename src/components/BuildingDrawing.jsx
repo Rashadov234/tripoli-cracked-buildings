@@ -1,4 +1,5 @@
 import { statusesById } from '../data/statuses.js';
+import { t } from '../i18n/index.js';
 import './BuildingDrawing.css';
 
 /*
@@ -234,11 +235,7 @@ const Collapse = ({ children }) => (
         fill="#b9c6d0"
         {...solidLine}
       />
-      <path
-        d="M60 280 84 244 112 262ZM128 280 150 236 186 270Z"
-        fill="#8f2f2f"
-        opacity="0.75"
-      />
+      <path d="M60 280 84 244 112 262ZM128 280 150 236 186 270Z" fill="#8f2f2f" opacity="0.75" />
       <path d="M92 208 86 176M148 214 158 184" stroke={NAVY} strokeWidth="3" />
     </g>
   </>
@@ -272,7 +269,10 @@ export default function BuildingDrawing({ ref, statusId, isHeritage }) {
       ref={ref}
       viewBox="0 0 240 300"
       role="img"
-      aria-label={`Symbolic drawing: ${isHeritage ? 'heritage house' : 'apartment block'}, ${status.label.toLowerCase()}`}
+      aria-label={t(
+        `Symbolic drawing: ${isHeritage ? 'heritage house' : 'apartment block'}, ${status.label.toLowerCase()}`,
+        `رسم رمزي: ${isHeritage ? 'منزل تراثي' : 'مبنى سكني'}، ${status.label}`,
+      )}
     >
       <path d="M-300 281H540V340H-300Z" fill="#d9e8ef" />
       {statusId === 'demolished' ? <Collapse>{house}</Collapse> : house}

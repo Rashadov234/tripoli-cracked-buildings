@@ -22,6 +22,17 @@ npm run dev
 | `npm run build`   | Creates the final site in `dist`                |
 | `npm run preview` | Shows the final site from `dist` on your computer |
 
+## Languages
+
+The site is in English at `/en/` and in Arabic at `/ar/` (right to left). `/` opens `/en/`.
+A link above the title switches language and keeps the reader's place.
+
+- Page text sits next to its English original: `t('Close', 'إغلاق')` (see `src/i18n/index.js`).
+- Neighbourhood names in Arabic are in `src/data/neighbourhoods.js` (`nameAr`, `mapNameAr`).
+- The notes in Arabic are in `src/data/notes-ar.json`, keyed by the English note.
+  `buildings.json` keeps the English notes, because the site reads them to find report numbers.
+- `vercel.json` makes `/en/` and `/ar/` work on Vercel.
+
 ## Put it on Vercel
 
 **With GitHub:** push this folder to a repository, then in Vercel choose **Add New > Project** and import it. Vercel recognises Vite, so keep the settings it suggests and press **Deploy**.

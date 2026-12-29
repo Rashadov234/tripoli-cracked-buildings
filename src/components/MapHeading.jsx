@@ -1,11 +1,12 @@
 import { neighbourhoods } from '../data/neighbourhoods.js';
 import { overviewText } from '../data/topics.js';
+import { buildingsInArabic, t } from '../i18n/index.js';
 import { MAP_HASH } from '../lib/route.js';
 import './MapHeading.css';
 
 const views = [
-  { id: 'map', label: 'Full Map' },
-  { id: 'stacks', label: 'By Neighbourhood' },
+  { id: 'map', label: t('Full Map', 'الخريطة كاملة') },
+  { id: 'stacks', label: t('By Neighbourhood', 'حسب الحي') },
 ];
 
 /** For example "Al-Sweiqa has 9, Al-Mahatra has 4, and 6 other neighbourhoods have the rest." */
@@ -15,12 +16,23 @@ function describeSpread(topic) {
     .filter(({ count }) => count > 0)
     .sort((a, b) => b.count - a.count);
 
-  if (!second) return `In ${first.name}.`;
+  if (!second) return t(`In ${first.name}.`, `كلها في ${first.name}.`);
 
-  const leaders = `${first.name} has ${first.count}, ${second.name} has ${second.count}`;
+  const leaders = t(
+    `${first.name} has ${first.count}, ${second.name} has ${second.count}`,
+    `في ${first.name} ${first.count}، وفي ${second.name} ${second.count}`,
+  );
   if (others.length === 0) return `${leaders}.`;
-  if (others.length === 1) return `${leaders}, and 1 other neighbourhood has the rest.`;
-  return `${leaders}, and ${others.length} other neighbourhoods have the rest.`;
+  if (others.length === 1) {
+    return t(
+      `${leaders}, and 1 other neighbourhood has the rest.`,
+      `${leaders}، والباقي في حيّ آخر.`,
+    );
+  }
+  return t(
+    `${leaders}, and ${others.length} other neighbourhoods have the rest.`,
+    `${leaders}، والباقي موزّع على ${others.length === 2 ? 'حيّين آخرين' : `${others.length} أحياء أخرى`}.`,
+  );
 }
 
 function describeNeighbourhood({ buildings }) {
@@ -30,9 +42,14 @@ function describeNeighbourhood({ buildings }) {
   const heritage = count((building) => building.isHeritage);
 
   return [
-    `${forDemolition} ordered or already demolished, ${blank} with blank notes.`,
-    heritage > 0 ? `${heritage} in a heritage zone.` : 'None in a heritage zone.',
-    'Click any building to open its file.',
+    t(
+      `${forDemolition} ordered or already demolished, ${blank} with blank notes.`,
+      `مقرَّر هدمها أو هُدمت: ${forDemolition}. ملاحظاتها فارغة: ${blank}.`,
+    ),
+    heritage > 0
+      ? t(`${heritage} in a heritage zone.`, `في منطقة تراثية: ${heritage}.`)
+      : t('None in a heritage zone.', 'لا شيء منها في منطقة تراثية.'),
+    t('Click any building to open its file.', 'اضغط على أي مبنى لفتح ملفه.'),
   ].join(' ');
 }
 
@@ -41,10 +58,13 @@ function NeighbourhoodHeading({ neighbourhood }) {
   return (
     <div className="slide-in">
       <a className="back-link map-heading__back" href={MAP_HASH}>
-        ← Back to the map
+        {t('← Back to the map', '→ العودة إلى الخريطة')}
       </a>
       <h2 className="section-title">
-        {`${neighbourhood.name}: ${count} ${count === 1 ? 'building' : 'buildings'}`}
+        {t(
+          `${neighbourhood.name}: ${count} ${count === 1 ? 'building' : 'buildings'}`,
+          `${neighbourhood.name}: ${buildingsInArabic(count)}`,
+        )}
       </h2>
       <p className="section-intro">{describeNeighbourhood(neighbourhood)}</p>
     </div>

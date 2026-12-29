@@ -7,10 +7,6 @@ export default function Hero({ hidden }) {
       <div className="container hero__inner">
         <div>
           <h1>Tripoli listed 135 cracked buildings. For 40 of them, the notes are blank</h1>
-          <p>
-            Every drawing is one entry in the municipality's letter. Pick a topic to light it up on
-            the map, click a neighbourhood to walk in, then click a building to open its file.
-          </p>
         </div>
 
         <div className="hero__cards">

@@ -5,7 +5,6 @@ import { BuildingIconSprite } from './components/BuildingIcon.jsx';
 import Hero from './components/Hero.jsx';
 import MapSection from './components/MapSection.jsx';
 import Register from './components/Register.jsx';
-import Sources from './components/Sources.jsx';
 import { neighbourhoodsById } from './data/neighbourhoods.js';
 import { topicsById } from './data/topics.js';
 import { prefersReducedMotion } from './lib/motion.js';
@@ -121,7 +120,6 @@ export default function App() {
           onOpenBuilding={openBuilding}
         />
         <Register hidden={!isRegister} onOpenBuilding={openBuilding} />
-        <Sources hidden={isRegister} />
       </main>
 
       {openFile && (

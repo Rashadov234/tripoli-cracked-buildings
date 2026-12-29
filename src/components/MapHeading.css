@@ -1,0 +1,14 @@
+.map-heading__back {
+  margin-bottom: 14px;
+}
+
+.map-heading__views {
+  display: flex;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.map-heading__views .pill[aria-pressed='true'] {
+  background: var(--navy);
+  color: #fff;
+}

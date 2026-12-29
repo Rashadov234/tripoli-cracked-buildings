@@ -1,0 +1,72 @@
+.topic-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 16px 0 12px;
+}
+
+/* Pushes the last two topics onto their own line. */
+.topic-filter__line-break {
+  flex-basis: 100%;
+  height: 0;
+}
+
+.topic-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 13px 4px 9px;
+  font-size: 14px;
+}
+
+.topic-button svg {
+  flex: none;
+  width: 19px;
+  height: 27px;
+}
+
+.topic-button__count {
+  color: var(--muted);
+}
+
+.topic-button[aria-pressed='true'] {
+  border-color: transparent;
+  background: var(--accent-gradient-deep);
+  color: #fff;
+}
+
+.topic-button[aria-pressed='true'] svg {
+  border-radius: 4px;
+  background: #fff;
+}
+
+.topic-button[aria-pressed='true'] .topic-button__count {
+  color: #fff;
+}
+
+.topic-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+@media (max-width: 640px) {
+  .topic-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .topic-filter__line-break {
+    display: none;
+  }
+
+  .topic-button {
+    padding: 4px 8px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: left;
+  }
+
+  .topic-button__count {
+    margin-left: auto;
+  }
+}

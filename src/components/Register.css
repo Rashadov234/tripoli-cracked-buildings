@@ -1,0 +1,140 @@
+.register {
+  margin-top: 20px;
+  padding-block: 52px;
+  border-block: 1px solid var(--line);
+  background: var(--tint);
+}
+
+.register__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 18px 0 12px;
+}
+
+.register__filters select,
+.register__filters input {
+  flex: 1 1 180px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.register__count {
+  margin-bottom: 8px;
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+
+.register__more {
+  margin-top: 16px;
+}
+
+/* ---------- Table ---------- */
+
+.register table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.register th {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.register td {
+  padding: 11px 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--body);
+  line-height: 1.45;
+  vertical-align: top;
+}
+
+/* Property number, status and notes */
+.register td:nth-child(2) {
+  width: 15%;
+}
+
+.register td:nth-child(5) {
+  width: 20%;
+}
+
+.register td:nth-child(6) {
+  width: 38%;
+}
+
+.register tbody tr {
+  cursor: pointer;
+}
+
+.register tbody tr:hover {
+  background: var(--accent-soft);
+}
+
+.register td button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-deep);
+  font-weight: 800;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.register__status {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--navy);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.register__status svg {
+  flex: none;
+  width: 18px;
+  height: 25px;
+}
+
+/* ---------- Phones: each row becomes a block ---------- */
+
+@media (max-width: 700px) {
+  .register thead {
+    display: none;
+  }
+
+  .register tr {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  .register td:nth-child(n) {
+    display: block;
+    width: auto;
+    padding: 2px 6px;
+    border: 0;
+  }
+
+  .register td:first-child {
+    display: none;
+  }
+
+  .register td:nth-child(2) button {
+    min-height: 32px;
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,1082 @@
+[
+  {
+    "item": 1,
+    "propertyNumber": "159-161",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Being restored by Eng. Qotb \"Robust\" — the Tahesh & Dannaoui building (property 161) and the Bay Haitham building (property 159)"
+  },
+  {
+    "item": 2,
+    "propertyNumber": "149",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 3,
+    "propertyNumber": "128",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 1)"
+  },
+  {
+    "item": 4,
+    "propertyNumber": "167",
+    "neighbourhoodId": "al-haddadine",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "For demolition down to ground-floor level, in coordination with the Directorate General of Antiquities; for demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 1)"
+  },
+  {
+    "item": 5,
+    "propertyNumber": "207",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete and soil testing required, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 1)"
+  },
+  {
+    "item": 6,
+    "propertyNumber": "170",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete and soil testing required, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 1)"
+  },
+  {
+    "item": 7,
+    "propertyNumber": "333",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 1)"
+  },
+  {
+    "item": 8,
+    "propertyNumber": "151",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "demolished",
+    "notes": "The building was fully demolished in April 2026 by the Higher Relief Authority. For demolition, per the recommendation of Khatib & Alami Engineering Office (Report 1)"
+  },
+  {
+    "item": 9,
+    "propertyNumber": "1003",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit No. 16/2026 issued by the owners for units 1-2-3-4-5. Concrete testing required, per the engineering office's recommendation. Demolition decided per the recommendation in the laboratory testing report (Report 3)"
+  },
+  {
+    "item": 10,
+    "propertyNumber": "1005",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 3). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 11,
+    "propertyNumber": "2054",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforced with support from the Order of Engineers' Cracked Buildings Support Fund. Concrete testing required, per the engineering office's recommendation (Report 3). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 12,
+    "propertyNumber": "306",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition while keeping the ground floor if classified as heritage by the Directorate General of Antiquities; if not classified, full demolition is preferable — per the engineering office's recommendation (Report 3)"
+  },
+  {
+    "item": 13,
+    "propertyNumber": "746",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit No. 7/2026 issued by the owners. Concrete testing required, per the engineering office's recommendation (Report 3)"
+  },
+  {
+    "item": 14,
+    "propertyNumber": "977",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation of unit 4 (storeroom), the garage, and the ground-floor basement areas only under prior notice 112, then of the entire building under notice 1172, as reinforcement was not carried out"
+  },
+  {
+    "item": 15,
+    "propertyNumber": "2336",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 16,
+    "propertyNumber": "174",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 2)"
+  },
+  {
+    "item": 17,
+    "propertyNumber": "3270",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, with demolition of at least the first floor, per the engineering office's recommendation (Report 2)"
+  },
+  {
+    "item": 18,
+    "propertyNumber": "5628",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit No. 13/2026 issued by the owners. For demolition, coordinating with Qadisha (water authority) regarding the existing pump station, per the engineering office's recommendation (Report 2)"
+  },
+  {
+    "item": 19,
+    "propertyNumber": "5632",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit No. 14/2026 issued by the owners. For demolition, per the engineering office's recommendation (Report 2)"
+  },
+  {
+    "item": 20,
+    "propertyNumber": "147",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Unauthorized construction. For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 2)"
+  },
+  {
+    "item": 21,
+    "propertyNumber": "265",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 2). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 22,
+    "propertyNumber": "266",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 2). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 23,
+    "propertyNumber": "267",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 2). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 24,
+    "propertyNumber": "268",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 2). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 25,
+    "propertyNumber": "269",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 2). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 26,
+    "propertyNumber": "1827",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 4)"
+  },
+  {
+    "item": 27,
+    "propertyNumber": "1828",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 4)"
+  },
+  {
+    "item": 28,
+    "propertyNumber": "1829",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition of blocks A, B, C & D, per the engineering office's recommendation (Report 4)"
+  },
+  {
+    "item": 29,
+    "propertyNumber": "1992",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "denied",
+    "notes": "Inspection was not permitted, per the engineering office's statement (Report 4); an unauthorized sixth floor exists"
+  },
+  {
+    "item": 30,
+    "propertyNumber": "398",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit No. 21/2026 issued by the owners. Concrete testing required, per the engineering office's recommendation (Report 5). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 31,
+    "propertyNumber": "4997",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit No. 23/2026 issued by the owners. Reinforced with support from the Order of Engineers' Cracked Buildings Support Fund. Concrete testing required, per the engineering office's recommendation (Report 5). Demolition decided per the recommendation in the laboratory testing report"
+  },
+  {
+    "item": 32,
+    "propertyNumber": "3628",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1490 in process. For demolition down to ground-floor level, per the engineering office's recommendation (Report 5)"
+  },
+  {
+    "item": 33,
+    "propertyNumber": "1027",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Concrete testing required and removal of the seventh and eighth floors of block B, given the weak structural condition of the seventh floor, per the engineering office's recommendation (Report 5)"
+  },
+  {
+    "item": 34,
+    "propertyNumber": "101",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 35,
+    "propertyNumber": "2576",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1249 in process (unit 6). Concrete testing required, per the engineering office's recommendation"
+  },
+  {
+    "item": 36,
+    "propertyNumber": "50/23-25-26-27-29-30-31-32-38-41-42-43-44-46",
+    "neighbourhoodId": "al-mahatra",
+    "isHeritage": true,
+    "statusId": "violation",
+    "notes": "Notice 466 for the violation of adding 3 unauthorized floors"
+  },
+  {
+    "item": 37,
+    "propertyNumber": "309",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Demolition of the top floor while preserving the ground floor, per the engineering committee's recommendations"
+  },
+  {
+    "item": 38,
+    "propertyNumber": "7/16-140-224-10-11",
+    "neighbourhoodId": "al-remmaneh",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 39,
+    "propertyNumber": "45/42-117-120-194-140-217",
+    "neighbourhoodId": "al-mahatra",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 40,
+    "propertyNumber": "119/28-29-60-61-75",
+    "neighbourhoodId": "al-hadid",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 41,
+    "propertyNumber": "102",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 42,
+    "propertyNumber": "402",
+    "neighbourhoodId": "al-haddadine",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 43,
+    "propertyNumber": "260",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Demolition of the last two floors (third and fourth), per the engineering committee's recommendations. For demolition, per the engineering office's recommendation"
+  },
+  {
+    "item": 44,
+    "propertyNumber": "41/6-12-13-15-22",
+    "neighbourhoodId": "al-mahatra",
+    "isHeritage": true,
+    "statusId": "evacuation",
+    "notes": "Evacuation of the occupied units 6 and 13"
+  },
+  {
+    "item": 45,
+    "propertyNumber": "4777",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete testing required, per the engineering office's recommendation"
+  },
+  {
+    "item": 46,
+    "propertyNumber": "44/19-23-28-33",
+    "neighbourhoodId": "al-mahatra",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 47,
+    "propertyNumber": "170",
+    "neighbourhoodId": "al-zahiriyeh",
+    "isHeritage": true,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/844 in process"
+  },
+  {
+    "item": 48,
+    "propertyNumber": "3098/107-108",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "Demolition per the Order of Engineers' recommendations (Item 2)"
+  },
+  {
+    "item": 49,
+    "propertyNumber": "3093",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 50,
+    "propertyNumber": "3773",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Application in process stating restoration was carried out, under No. 2026/M/1797. For demolition, per the engineering office's recommendation (Report 8)"
+  },
+  {
+    "item": 51,
+    "propertyNumber": "4661",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 8)"
+  },
+  {
+    "item": 52,
+    "propertyNumber": "55",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority)"
+  },
+  {
+    "item": 53,
+    "propertyNumber": "5422",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit No. 17/2026 issued by the owners for unit 9. Concrete testing required, per the engineering office's recommendation (Report 8)"
+  },
+  {
+    "item": 54,
+    "propertyNumber": "86",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 55,
+    "propertyNumber": "3",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 8)"
+  },
+  {
+    "item": 56,
+    "propertyNumber": "362/5 و362",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 57,
+    "propertyNumber": "435",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Demolition; note that the building is unauthorized construction"
+  },
+  {
+    "item": 58,
+    "propertyNumber": "4220",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1160 in process. Concrete testing required, per the engineering office's recommendation (Report 7). Visual inspection shows reinforcement cost would be high; for demolition down to ground-floor level"
+  },
+  {
+    "item": 59,
+    "propertyNumber": "3755",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 7)"
+  },
+  {
+    "item": 60,
+    "propertyNumber": "286",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 61,
+    "propertyNumber": "240",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1488 in process"
+  },
+  {
+    "item": 62,
+    "propertyNumber": "2058/15",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation of the right-hand apartment on the second floor, unit 15 only"
+  },
+  {
+    "item": 63,
+    "propertyNumber": "1995",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1607 in process (unit 50). Concrete testing required, per the engineering office's recommendation"
+  },
+  {
+    "item": 64,
+    "propertyNumber": "1869",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition of blocks A & B, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority)"
+  },
+  {
+    "item": 65,
+    "propertyNumber": "1618",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete testing required, per the engineering office's recommendation"
+  },
+  {
+    "item": 66,
+    "propertyNumber": "250",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1336 in process. Evacuation of the top floor per the engineering committee's recommendations. For demolition, per the engineering office's recommendation"
+  },
+  {
+    "item": 67,
+    "propertyNumber": "62",
+    "neighbourhoodId": "al-hadid",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 68,
+    "propertyNumber": "516",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolished",
+    "notes": "The building was fully demolished in July 2026 by the Higher Relief Authority (Al-Yaman Trading & General Contracting Co.). For demolition, per the engineering office's recommendation"
+  },
+  {
+    "item": 69,
+    "propertyNumber": "141/1-3-2-4",
+    "neighbourhoodId": "al-haddadine",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "Units 2 and 4 for demolition; units 1 and 3 for evacuation pending reinforcement and restoration"
+  },
+  {
+    "item": 70,
+    "propertyNumber": "276",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "demolished",
+    "notes": "The building was fully demolished in July 2026 by the Higher Relief Authority (Al-Yaman Trading & General Contracting Co.). For demolition, per the engineering office's recommendation"
+  },
+  {
+    "item": 71,
+    "propertyNumber": "387",
+    "neighbourhoodId": "al-tal",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 72,
+    "propertyNumber": "33 (مقسم 47و65)",
+    "neighbourhoodId": "al-hadid",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 73,
+    "propertyNumber": "122",
+    "neighbourhoodId": "al-hadid",
+    "isHeritage": true,
+    "statusId": "evacuation",
+    "notes": "Evacuation of unit 1 only"
+  },
+  {
+    "item": 74,
+    "propertyNumber": "158",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 75,
+    "propertyNumber": "3092",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 76,
+    "propertyNumber": "394",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1749 in process. For demolition, per the engineering office's recommendation (Report 6)"
+  },
+  {
+    "item": 77,
+    "propertyNumber": "693",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1830 in process. For demolition down to ground-floor level, per the engineering office's recommendation (Report 6)"
+  },
+  {
+    "item": 78,
+    "propertyNumber": "382",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 187). Concrete testing required, per the engineering office's recommendation (Report 10)"
+  },
+  {
+    "item": 79,
+    "propertyNumber": "327",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 182)"
+  },
+  {
+    "item": 80,
+    "propertyNumber": "344",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 190)"
+  },
+  {
+    "item": 81,
+    "propertyNumber": "247",
+    "neighbourhoodId": "al-haddadine",
+    "isHeritage": true,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 059)"
+  },
+  {
+    "item": 82,
+    "propertyNumber": "348",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 191)"
+  },
+  {
+    "item": 83,
+    "propertyNumber": "552",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 226). Concrete testing required, per the engineering office's recommendation (Report 10)"
+  },
+  {
+    "item": 84,
+    "propertyNumber": "115",
+    "neighbourhoodId": "al-tal",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Application No. 1132/2026 for acknowledgment and re-inspection, as restoration was carried out by Mohammad Al-Ahmad. Evacuation per the Order of Engineers' recommendations (Item 138). Concrete testing required, per the engineering office's recommendation (Report 10)"
+  },
+  {
+    "item": 85,
+    "propertyNumber": "466",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforced with support from the Order of Engineers' Cracked Buildings Support Fund. Evacuation per the Order of Engineers' recommendations (Item 219)"
+  },
+  {
+    "item": 86,
+    "propertyNumber": "400",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": true,
+    "statusId": "demolition",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 192). For demolition, per the engineering office's recommendation (Report 10)"
+  },
+  {
+    "item": 87,
+    "propertyNumber": "4047",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 141). Concrete testing required, per the engineering office's recommendation (Report 10)"
+  },
+  {
+    "item": 88,
+    "propertyNumber": "269",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Application No. 1055/2026: the owner stated that restoration was carried out, with an engineering report from Robust Co.; the application is in process"
+  },
+  {
+    "item": 89,
+    "propertyNumber": "5067",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Concrete testing required, per the engineering office's recommendation (Report 11)"
+  },
+  {
+    "item": 90,
+    "propertyNumber": "3095",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 91,
+    "propertyNumber": "529",
+    "neighbourhoodId": "al-tal",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Restoration application and objection: No. 1309/2026"
+  },
+  {
+    "item": 92,
+    "propertyNumber": "4342",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 117). Concrete testing required for blocks A-B-C-D-E-F, per the engineering office's recommendation (Report 11)"
+  },
+  {
+    "item": 93,
+    "propertyNumber": "578",
+    "neighbourhoodId": "al-haddadine",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 139)"
+  },
+  {
+    "item": 94,
+    "propertyNumber": "650",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 95,
+    "propertyNumber": "4275",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1489 in process. Concrete testing required, per the engineering office's recommendation (Report 11)"
+  },
+  {
+    "item": 96,
+    "propertyNumber": "4742",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1149 in process"
+  },
+  {
+    "item": 97,
+    "propertyNumber": "348",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 98,
+    "propertyNumber": "106",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 206)"
+  },
+  {
+    "item": 99,
+    "propertyNumber": "473",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 214). Concrete testing required, per the engineering office's recommendation (Report 11)"
+  },
+  {
+    "item": 100,
+    "propertyNumber": "19",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 216)"
+  },
+  {
+    "item": 101,
+    "propertyNumber": "3771",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 181)"
+  },
+  {
+    "item": 102,
+    "propertyNumber": "404",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 185)"
+  },
+  {
+    "item": 103,
+    "propertyNumber": "219",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 210)"
+  },
+  {
+    "item": 104,
+    "propertyNumber": "443",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "testing",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 186). Concrete testing required, per the engineering office's recommendation (Report 11)"
+  },
+  {
+    "item": 105,
+    "propertyNumber": "1035",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 193)"
+  },
+  {
+    "item": 106,
+    "propertyNumber": "5041",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation of the apartment on the first floor"
+  },
+  {
+    "item": 107,
+    "propertyNumber": "426",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 198)"
+  },
+  {
+    "item": 108,
+    "propertyNumber": "626",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "For demolition, per the recommendation of Khatib & Alami Engineering Studies Office (commissioned by the Higher Relief Authority) (Report 11)"
+  },
+  {
+    "item": 109,
+    "propertyNumber": "162",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 110,
+    "propertyNumber": "701",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 111,
+    "propertyNumber": "201",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 112,
+    "propertyNumber": "408",
+    "neighbourhoodId": "al-tal",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 113,
+    "propertyNumber": "462",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Being restored by Eng. Qotb \"Robust\". Evacuation per the Order of Engineers' recommendations (Item 195)"
+  },
+  {
+    "item": 114,
+    "propertyNumber": "311",
+    "neighbourhoodId": "bab-al-tebbaneh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation per the Order of Engineers' recommendations (Item 209)"
+  },
+  {
+    "item": 115,
+    "propertyNumber": "1150",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "demolition",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1606 in process. For demolition, per the engineering office's recommendation (Report 6)"
+  },
+  {
+    "item": 116,
+    "propertyNumber": "1554",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1632 in process"
+  },
+  {
+    "item": 117,
+    "propertyNumber": "2902",
+    "neighbourhoodId": "bassatine-tripoli",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation of block 1"
+  },
+  {
+    "item": 118,
+    "propertyNumber": "4685",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "restoration",
+    "notes": "Reinforcement/restoration permit application No. 2026/M/1626 in process. Reinforced with support from the Order of Engineers' Cracked Buildings Support Fund. Evacuation per the Order of Engineers' recommendations (Item 142)"
+  },
+  {
+    "item": 119,
+    "propertyNumber": "174",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 120,
+    "propertyNumber": "127",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 121,
+    "propertyNumber": "606",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "evacuation",
+    "notes": "Evacuation of block 1 only"
+  },
+  {
+    "item": 122,
+    "propertyNumber": "230",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 123,
+    "propertyNumber": "229",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 124,
+    "propertyNumber": "3094",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 125,
+    "propertyNumber": "3096",
+    "neighbourhoodId": "zeitoun-tripoli",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 126,
+    "propertyNumber": "2",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "denied",
+    "notes": "Order of Engineers inspection could not be carried out, ref. 217/2026 S.M."
+  },
+  {
+    "item": 127,
+    "propertyNumber": "327",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 128,
+    "propertyNumber": "334",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 129,
+    "propertyNumber": "328",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 130,
+    "propertyNumber": "366",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 131,
+    "propertyNumber": "699",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 132,
+    "propertyNumber": "431",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 133,
+    "propertyNumber": "658",
+    "neighbourhoodId": "al-qobbeh",
+    "isHeritage": false,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 134,
+    "propertyNumber": "360",
+    "neighbourhoodId": "al-sweiqa",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  },
+  {
+    "item": 135,
+    "propertyNumber": "5\\51-52",
+    "neighbourhoodId": "al-remmaneh",
+    "isHeritage": true,
+    "statusId": "blank",
+    "notes": ""
+  }
+]

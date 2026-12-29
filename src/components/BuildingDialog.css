@@ -1,0 +1,214 @@
+.building-dialog {
+  width: min(1040px, calc(100vw - 32px));
+  max-width: none;
+  height: min(680px, calc(100dvh - 32px));
+  max-height: none;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: #fff;
+  color: var(--navy);
+  box-shadow: 0 20px 50px #1018284d;
+}
+
+.building-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: dialog-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.building-dialog::backdrop {
+  background: #1e3a5f8c;
+  backdrop-filter: blur(3px);
+  animation: backdrop-in 0.25s;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- Top bar ---------- */
+
+.building-dialog__bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.building-dialog__bar p {
+  flex: 1;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.building-dialog__bar button {
+  min-width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  font-weight: 800;
+}
+
+.building-dialog__bar button:hover {
+  background: var(--accent-soft);
+}
+
+/* ---------- Drawing on the left, facts on the right ---------- */
+
+.building-dialog__content {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  min-height: 0;
+  overflow: auto;
+}
+
+.building-dialog__figure {
+  position: sticky;
+  top: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 100%);
+  place-items: end center;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #e8f4f8, #f8fbfc);
+}
+
+.building-dialog__figure svg {
+  width: 88%;
+  height: 94%;
+  max-height: 560px;
+  overflow: visible;
+}
+
+.building-dialog__info {
+  padding: 26px 26px 30px;
+}
+
+.building-dialog__info h2 {
+  margin-bottom: 12px;
+  font-size: clamp(24px, 3.4vw, 34px);
+  overflow-wrap: anywhere;
+}
+
+.building-dialog__info h3 {
+  margin: 22px 0 10px;
+  font-size: 18px;
+}
+
+.building-dialog__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.building-dialog__info dl {
+  margin: 18px 0 0;
+}
+
+.building-dialog__info dl div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+
+.building-dialog__info dt {
+  color: var(--muted);
+}
+
+.building-dialog__info dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* ---------- Notes ---------- */
+
+.building-dialog__note {
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--tint);
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.building-dialog__blank-notes {
+  padding: 26px 20px;
+  border: 1.5px dashed var(--red);
+  border-radius: 14px;
+  background: repeating-linear-gradient(135deg, #fff 0 10px, var(--red-soft) 10px 20px);
+  color: var(--red-ink);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Keeps the text readable on top of the stripes. */
+.building-dialog__blank-notes span {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #fff;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.building-dialog__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.building-dialog__links .pill {
+  color: var(--accent-deep);
+}
+
+.building-dialog__links .pill:hover {
+  background: var(--accent-soft);
+}
+
+/* ---------- Phones: full screen, drawing on top ---------- */
+
+@media (max-width: 700px) {
+  .building-dialog {
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .building-dialog__content {
+    display: block;
+  }
+
+  .building-dialog__figure {
+    position: static;
+    height: 230px;
+  }
+
+  .building-dialog__info {
+    padding: 20px 16px 28px;
+  }
+
+  .building-dialog__info dl div {
+    grid-template-columns: 110px minmax(0, 1fr);
+  }
+}

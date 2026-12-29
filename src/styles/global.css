@@ -1,0 +1,221 @@
+/* Colors, base styles, and the few classes shared by several components. */
+
+:root {
+  color-scheme: light only;
+
+  /* Text */
+  --navy: #1e3a5f;
+  --body: #475569;
+  --muted: #64748b;
+
+  /* Teal accent */
+  --accent: #0c9fc1;
+  --accent-light: #5bb2c6;
+  --accent-deep: #0a7f9c;
+  --accent-soft: #e8f4f8;
+  --accent-gradient-deep: linear-gradient(135deg, #0a7f9c, #0c9fc1);
+
+  /* Backgrounds and borders */
+  --tint: #f8fbfc;
+  --line: #eef2f6;
+  --line-strong: #e3ebf1;
+
+  /* Missing information */
+  --red: #df8080;
+  --red-ink: #b34b4b;
+  --red-soft: #fdeeee;
+}
+
+/* ---------- Base ---------- */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  background: #fff;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: #fff;
+  color: var(--navy);
+  font:
+    16px / 1.6 Cairo,
+    Tajawal,
+    system-ui,
+    sans-serif;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+button,
+select,
+input {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Layout ---------- */
+
+.top-strip {
+  height: 28px;
+  background: var(--navy);
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-inline: 20px;
+}
+
+/* White box around the map and the register table. */
+.panel {
+  overflow: clip;
+  padding: 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 1px 2px #1018280a;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .panel {
+    padding: 12px 10px;
+  }
+}
+
+/* ---------- Section headings ---------- */
+
+.section-title {
+  position: relative;
+  padding-left: 15px;
+  font-size: clamp(25px, 3.2vw, 36px);
+}
+
+.section-title::before {
+  content: '';
+  position: absolute;
+  top: 0.16em;
+  bottom: 0.16em;
+  left: 0;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-light));
+}
+
+.section-intro {
+  max-width: 70ch;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+/* ---------- Buttons and badges ---------- */
+
+.pill {
+  min-height: 44px;
+  padding: 6px 15px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.15s;
+}
+
+.pill:active {
+  transform: scale(0.95);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 20px;
+  border-radius: 12px;
+  background: var(--accent-deep);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px #0c9fc124;
+}
+
+.back-link:hover {
+  filter: brightness(0.93);
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 11px;
+  border-radius: 13px;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ---------- Motion ---------- */
+
+.slide-in {
+  animation: slide-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

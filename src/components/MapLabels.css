@@ -1,0 +1,100 @@
+.map-label {
+  position: absolute;
+  padding: 5px 2px 6px;
+  border-radius: 12px;
+  color: var(--navy);
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  animation: label-in 0.5s 0.25s both;
+}
+
+/* No building here belongs to the topic. */
+.map-label--no-match {
+  opacity: 0.35;
+}
+
+a.map-label:hover {
+  background: var(--accent-soft);
+}
+
+.map-label__count {
+  display: block;
+  color: var(--accent-deep);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+.map-label__count small {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.map-label__name {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.map-label__open {
+  display: block;
+  margin-top: 3px;
+  color: var(--accent-deep);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* On the map: count and name on one line. */
+.map-label--map {
+  padding: 1px 4px 3px;
+}
+
+.map-label--map .map-label__count {
+  display: inline;
+  font-size: 16px;
+}
+
+.map-label--map .map-label__name {
+  display: inline;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* In a close-up: heading above each status group. */
+.map-label--status {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+  height: 40px;
+  padding: 0 0 4px;
+  border-bottom: 2px solid var(--line-strong);
+  border-radius: 0;
+  text-align: left;
+}
+
+.map-label--status .map-label__count {
+  font-size: 22px;
+}
+
+.map-label--status .map-label__name {
+  line-height: 1.15;
+}
+
+.ground-line {
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(--line-strong);
+  animation: label-in 0.4s both;
+}
+
+@keyframes label-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

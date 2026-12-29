@@ -1,0 +1,81 @@
+/* Lines that draw themselves. They have pathLength 1, so one dash covers the whole line. */
+.drawing-crack {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: draw-line 1.3s 0.35s cubic-bezier(0.6, 0, 0.3, 1) both;
+}
+
+.drawing-pole {
+  stroke-dasharray: 1;
+  animation: draw-line 0.7s both;
+}
+
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+.drawing-window--going-dark {
+  fill: #46587a;
+  animation: lights-off 0.3s both;
+}
+
+@keyframes lights-off {
+  from {
+    fill: #ffd98a;
+  }
+}
+
+.drawing-scanner {
+  animation: scan 2.6s 0.3s ease-in-out infinite alternate;
+}
+
+@keyframes scan {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(190px);
+  }
+}
+
+.drawing-collapse {
+  opacity: 0;
+  transform: translateY(60px) scaleY(0.1);
+  transform-origin: 120px 280px;
+  animation: collapse 1.1s 0.5s cubic-bezier(0.6, 0, 0.9, 0.5) both;
+}
+
+@keyframes collapse {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  70% {
+    opacity: 1;
+  }
+}
+
+.drawing-rubble {
+  transform-origin: 120px 280px;
+  animation: rubble-rise 0.6s 1.3s both;
+}
+
+@keyframes rubble-rise {
+  from {
+    opacity: 0;
+    transform: scaleY(0.1);
+  }
+}
+
+.drawing-drop {
+  animation: drop-in 0.5s both;
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+}

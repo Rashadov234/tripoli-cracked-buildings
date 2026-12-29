@@ -1,0 +1,10 @@
+.map-section {
+  padding-block: 30px 44px;
+}
+
+.map-section__footnote {
+  max-width: 90ch;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}

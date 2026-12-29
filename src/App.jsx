@@ -108,7 +108,7 @@ export default function App() {
   return (
     <>
       <div className="top-strip" />
-      <Hero hidden={isRegister} activeTopicId={topicId} onShowTopic={showTopicOnMap} />
+      <Hero hidden={isRegister} />
       <Breadcrumb hidden={!isRegister} currentPage="Register" />
 
       <main>

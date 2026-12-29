@@ -26,7 +26,6 @@ export default function TopicFilter({ neighbourhood, activeTopicId, onToggleTopi
   return (
     <div className="topic-filter" role="group" aria-label="Highlight a status">
       {statusTopics.map((topic) => renderButton(topic, <BuildingIcon statusId={topic.id} />))}
-      <div className="topic-filter__line-break" />
       {renderButton(heritageTopic, <HeritageIcon />)}
       {renderButton(demolitionAndRepairTopic, <DemolitionAndRepairIcon />)}
     </div>

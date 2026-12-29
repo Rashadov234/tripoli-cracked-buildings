@@ -4,8 +4,8 @@ import { MAP_HASH } from '../lib/route.js';
 import './MapHeading.css';
 
 const views = [
-  { id: 'map', label: 'On the map' },
-  { id: 'stacks', label: 'Side by side' },
+  { id: 'map', label: 'Full Map' },
+  { id: 'stacks', label: 'By Neighbourhood' },
 ];
 
 /** For example "Al-Sweiqa has 9, Al-Mahatra has 4, and 6 other neighbourhoods have the rest." */
